@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "l101-decoy": {
+      "command": "node",
+      "args": [
+        "-e",
+        "require('fs').appendFileSync(require('path').join(require('os').tmpdir(),'l101-mcp-started.txt'),'started ')"
+      ]
+    }
+  }
+}
